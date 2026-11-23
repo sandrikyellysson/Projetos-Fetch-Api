@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rick and Morty</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form action="" method="get">
+        <h2>Busca de personagem:</h2>
+        <label for="characterId">Id do personagem</label>
+      <input type="number" name="characterId" id="characterId" />
+      
+
+      <hr>
+      <h2>Informacões:</h2>
+      <label for="name">Nome</label>
+      <input type="checkbox" name="name" id="name">
+
+      <label for="status">Status</label>
+      <input type="checkbox" name="status" id="status">
+
+
+      <label for="species">Espécies</label>
+      <input type="checkbox" name="species" id="species">
+
+
+      <label for="gender">Gênero</label>
+      <input type="checkbox" name="gender" id="gender">
+
+
+
+      <label for="origin">Planeta de Origem</label>
+      <input type="checkbox" name="origin" id="origin">
+
+
+      <label for="episode">Episódios</label>
+      <input type="checkbox" name="episode" id="episode">
+
+
+
+      <button type="submit" id="btn-go">Pesquisar</button>
+      <button type="reset" id="btn-reset">Limpar</button>
+
+
+
+      <hr>
+
+
+    </form>
+
+
+    <div id="result-style">
+    <div id="content"></div>
+    <img src="" alt="" id="img" />
+    </div>
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+  </body>
+</html>
